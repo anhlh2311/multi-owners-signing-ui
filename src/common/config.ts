@@ -9,8 +9,8 @@ const projectId = import.meta.env.VITE_WALLET_CONNECT_PROJECT_ID!;
 const metadata = {
 	name: "Multi Owners signing",
 	description: "Multi Owners signing",
-	url: "https://web3modal.com", // origin must match your domain & subdomain
-	icons: ["https://avatars.githubusercontent.com/u/37784886"],
+	url: "https://muosui.madeintoilet.com", // origin must match your domain & subdomain
+	icons: ["https://muosui.madeintoilet.com/key.png"],
 };
 
 const networks: [AppKitNetwork, ...AppKitNetwork[]] = [mainnet, sepolia];

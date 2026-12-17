@@ -27,7 +27,7 @@ function CardERC20Token() {
 			<Stack>
 				<Group>
 					<Avatar
-						src="https://frontend-stg.swapflow.io/images/WUSD.png"
+						src="/wusd.png"
 						radius="xl"
 						color="dark"
 						bg=""
